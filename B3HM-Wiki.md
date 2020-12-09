@@ -73,7 +73,6 @@ Via the WebUI you have two options.
 * Speedrun: This is a special mode meant to be used by speedrunners. This mode only allows the usage of "mod"-files from https://github.com/BLCM/bl3hotfixes/tree/master/point_in_time
 Those are archived official hotfixes from gearbox. If Speedrun-Mode is active, hotfixes WILL be replaced instead of merged and it can only be done ONCE per gamelaunch. This setting will be LOCKED (if enabled) as soon as hotfixes have been requested ONCE per game launch.
 This will also "inject" a little "news"-entry in the bottom left of the main menu where in addition to "Speedrun Mode active" a hash of the used file is shown. This hash and its related file are also printed to the WebUI-Console for verification purposes.
-
 See here for an example: https://gfycat.com/CavernousBabyishAfricanaugurbuzzard
 
 # Configuration via config.json
