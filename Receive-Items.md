@@ -21,3 +21,4 @@ Your SN should now be in the list above.
 You can also select a SN and click on the "Delete"-button to remove it.
 
 Once you've added SN(s) to the list, you can open/re-open the "Mail"-window in the game (F4 by default iirc) and you should now see your items in the list.
+![](https://raw.githubusercontent.com/c0dycode/BL3HotfixWebUI/master/wiki/img/ingamemail.png)
