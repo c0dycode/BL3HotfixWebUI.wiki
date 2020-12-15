@@ -8,6 +8,9 @@ This allows you to run mods that work similar to the mods you might be used to f
 * B3HM
 * Online connection
 
+## For the DLL it's recommended to use a "loader"
+* [BL3DX11Injection (DLL-Loader)](https://github.com/FromDarkHell/BL3DX11Injection)
+
 # B3HM Binaries
 There are two different binary-formats of B3HM available.
 * Exe
@@ -15,7 +18,7 @@ There are two different binary-formats of B3HM available.
 
 The Exe is the Standalone version of B3HM. You do not require anything else to run it.
 
-The Dll, on the other hand, needs to be either **injected** manually every time you launch the game or you can use some sort of loader that does it for you whenever you start the game.
+The Dll, on the other hand, needs to be either **injected** manually every time you launch the game or you can use some sort of loader (like [BL3DX11Injection](https://github.com/FromDarkHell/BL3DX11Injection)) that does it for you whenever you start the game.
 
 
 # How to install
