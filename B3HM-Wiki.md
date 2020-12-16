@@ -43,7 +43,7 @@ Note: Depending on your browser, this can take a bit. Either be patient or try a
 Once you do, you're ready to set everything up for modding.
 
 Get your desired mods from:
-https://github.com/BLCM/bl3mods
+https://github.com/BLCM/bl3mods/wiki
 
 You have two options to do that.
 In the WebUI you can either:
