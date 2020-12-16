@@ -9,7 +9,6 @@ For example:
 ![](https://raw.githubusercontent.com/c0dycode/BL3HotfixWebUI/master/wiki/img/serialnumber.png)
 
 The SN you need would be **AwAAAABsjoC8z5lBk2MaNwMCc/KINiYKLr4QAgAAAAAAlDEA**.
-Do NOT include **BL(** and **)**!!!!
 
 If you have entered an invalid SN, you will not see an item in the "Mail"-window in the game.
 
