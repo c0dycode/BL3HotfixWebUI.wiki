@@ -8,6 +8,9 @@ A: First of all, this is only/mainly developed by one person (c0dycode) and this
 It's likely that there are issues that I/we do not know about yet or don't know how to fix (yet, hopfully).
 So over time we'll know of more quirks and how to possibly fix or work around them. Until then, you might be on your own. Sorry.
 
+## Q: I'm too lazy to launch B3HM every time I want to use mods. How do I use the DLL-version?
+A: The most convenient way is to use [BL3 DX11 Injection](https://github.com/FromDarkHell/BL3DX11Injection/releases/). Refer to it's instructions for installing & configuration.
+
 ## Q: I'm trying to open B3HM but nothing happens. What do I do?
 A: Click the arrow in your systray (bottom right, where you can see the little icons). It's possible that it's hidden in there.
 If it's not, something went wrong. Check the `log.log`-file (open with any Texteditor) and let me know what it says.
