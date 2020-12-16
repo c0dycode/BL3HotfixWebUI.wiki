@@ -1,0 +1,33 @@
+# F.A.Q
+## Q: X and Y still don't work. What are you even doing?
+A: Well, I work on this in my free time. So time and motivation obviously play a big role when it comes to implementing new things or fixing bugs.
+On top of that, we never made a contract where I signed up to be your employee. So I'm honestly not obligated to do anything. :)
+
+## Q: I've asked multiple people for help with my issue and nobody could help me. Why not?
+A: First of all, this is only/mainly developed by one person (c0dycode) and this is a completely new piece software tested by only a handful of people.
+It's likely that there are issues that I/we do not know about yet or don't know how to fix (yet, hopfully).
+So over time we'll know of more quirks and how to possibly fix or work around them. Until then, you might be on your own. Sorry.
+
+## Q: I'm trying to open B3HM but nothing happens. What do I do?
+A: Click the arrow in your systray (bottom right, where you can see the little icons). It's possible that it's hidden in there.
+If it's not, something went wrong. Check the `log.log`-file (open with any Texteditor) and let me know what it says.
+
+## Q: My hotfixes are not being applied. Why?
+A: Either your game has no internet connection (this is 100% required for now) or some required step failed.
+Check the log.log-file and/or the log-window in the WebUI.
+
+## Q: The Websocket of the WebUI takes very long to connect. What can I do?
+A: Unfortunately this is still somewhat of a mystery to me. The only thing I did find out was, using a different browser usually helps.
+For me, Firefox CAN take a long time to connect, whereas Edge pretty much connects immediately. I don't know what's causing this, so it's very difficult to fix.
+
+## Q: The item I am supposed to receive via the "Receive Items"-tab does not show up. What's going on?
+A: This can be caused by two things.
+1. The SerialNumber you entered is considered "invalid" by the game.
+2. You need to re-open the Mail-window for it to show up.
+
+## Q: Something happened to my game/save/pc. What happened?
+A: Well, I don't know. All I know is, that the disclaimer told you that you basically use this at your own risk. Sorry.
+
+## Q: Nothing works and this sucks, right?
+A: No :( I obviously can not guarantee that everything works flawlessly for everyone. If I DO know that things are not working for some people, I'll try my best to fix it. However, in some cases it'll be very difficult to reproduce issues and therefore it's very difficult to fix.
+Especially if it works fine for hundreds/thousands of people. If the majority of people do NOT have the same problem, it has most likely something to do with your own system.
