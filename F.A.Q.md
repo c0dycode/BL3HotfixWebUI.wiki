@@ -1,4 +1,7 @@
 # F.A.Q
+## Q: How can I create my own BL3 mods?
+A: Documentation for creating BL3 mods is still in very early stages, but a good starting place is on the BLCMods wiki: https://github.com/BLCM/BLCMods/wiki/Borderlands-3-Hotfix-Modding
+
 ## Q: X and Y still don't work. What are you even doing?
 A: Well, I work on this in my free time. So time and motivation obviously play a big role when it comes to implementing new things or fixing bugs.
 On top of that, we never made a contract where I signed up to be your employee. So I'm honestly not obligated to do anything. :)
