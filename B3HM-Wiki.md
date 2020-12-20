@@ -11,6 +11,17 @@ This allows you to run mods that work similar to the mods you might be used to f
 ## For the DLL it's recommended to use a "loader"
 * [BL3DX11Injection (DLL-Loader)](https://github.com/FromDarkHell/BL3DX11Injection)
 
+# WARNING
+A special warning for users that have **McAffee** installed.
+
+There has been a report of it:
+1. Blocking B3HM and crashing the game
+2. Even going to the lengths of "uninstalling" chrome (in the case of the bugreport)
+
+Ideally you should make sure to add an exception to your antivirus program beforehand! 
+Use your preferred search-engine to find out how to do so.
+
+
 # B3HM Binaries
 There are two different binary-formats of B3HM available.
 * Exe
