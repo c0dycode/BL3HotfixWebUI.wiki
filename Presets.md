@@ -7,6 +7,7 @@ Absolutely! For that, you just have to share the "prst"-file from within the "Pr
 The location of this folder depends on whether you use the DLL-version or the standalone application of B3HM.
 
 If you use the DLL, the **Presets**-folder will be in the same folder as your **"Borderlands3.exe"**.
+
 For example: `C:\Steam\steamapps\common\Borderlands 3\OakGame\Binaries\Win64\Presets`
 
 If you use B3HM as application, the `Presets` folder will be in the same folder as the `B3HM.exe`.
