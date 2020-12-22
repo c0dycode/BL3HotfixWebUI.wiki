@@ -1,9 +1,9 @@
-# What are presets?
-Presets are basically "modpacks" - except they're a little more dynamic.
+# Q: What are presets?
+A: Presets are basically "modpacks" - except they're a little more dynamic.
 They're basically just a collection of url(s) path(s) to files.
 
-# Can I share presets with others?
-Absolutely! For that, you just have to share the "prst"-file from within the "Presets" folder.
+# Q: Can I share presets with others?
+A: Absolutely! For that, you just have to share the "prst"-file from within the "Presets" folder.
 The location of this folder depends on whether you use the DLL-version or the standalone application of B3HM.
 
 If you use the DLL, the **Presets**-folder will be in the same folder as your **"Borderlands3.exe"**.
