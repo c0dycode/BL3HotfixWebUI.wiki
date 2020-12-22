@@ -2,6 +2,10 @@
 ## Q: How can I create my own BL3 mods?
 A: Documentation for creating BL3 mods is still in very early stages, but a good starting place is on the BLCMods wiki: https://github.com/BLCM/BLCMods/wiki/Borderlands-3-Hotfix-Modding
 
+## Q: I "Deactivated" a mod and reloaded the hotfixes but the mod is still active?
+A: That's very likely to happen, yes. Once a hotfix has been applied, chances are that the object will not have been "unloaded" by the game, so the changes are still applied. You'd have to restart your game in order for this mod to not be applied anymore. No way around that.
+This is supposed to be a way to enable/disable a specific mods without having to delete / re-add them every time.
+
 ## Q: X and Y still don't work. What are you even doing?
 A: Well, I work on this in my free time. So time and motivation obviously play a big role when it comes to implementing new things or fixing bugs.
 On top of that, we never made a contract where I signed up to be your employee. So I'm honestly not obligated to do anything. :)
