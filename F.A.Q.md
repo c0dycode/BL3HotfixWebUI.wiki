@@ -2,6 +2,9 @@
 ## Q: How can I create my own BL3 mods?
 A: Documentation for creating BL3 mods is still in very early stages, but a good starting place is on the BLCMods wiki: https://github.com/BLCM/BLCMods/wiki/Borderlands-3-Hotfix-Modding
 
+## Q: Does this work for console?
+A: Not as far as I know. Sorry :/
+
 ## Q: Does the WebUI need to be open to use mods?
 A: No, the webui is only ever needed if you want to make changes (add/remove/disable/enable) mods, manage presets etc. Otherwise only the application needs to be running. And if you use the DLL, you don't need to do anything besides running the game :)
 
