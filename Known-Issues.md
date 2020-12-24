@@ -14,3 +14,6 @@ This happens for unknown reasons and the only workaround I've found was to use a
 
 # I closed B3HM but the icon always stays behind in the systray
 Yeah, I know :/ It's an annoying little bug. I'll try to figure out why that is on the future. For now, just move the cursor over it and it should disappear.
+
+# Websocket just won't connect. No matter how long I wait!
+We've seen this happening with the "Brave" browser. Don't know why that is. The easiest workaround is, use a different browser for the WebUI.
