@@ -2,6 +2,9 @@
 ## Q: How can I create my own BL3 mods?
 A: Documentation for creating BL3 mods is still in very early stages, but a good starting place is on the BLCMods wiki: https://github.com/BLCM/BLCMods/wiki/Borderlands-3-Hotfix-Modding
 
+## Q: Does the WebUI need to be open to use mods?
+A: No, the webui is only ever needed if you want to make changes (add/remove/disable/enable) mods, manage presets etc. Otherwise only the application needs to be running. And if you use the DLL, you don't need to do anything besides running the game :)
+
 ## Q: I "Deactivated" a mod and reloaded the hotfixes but the mod is still active?
 A: That's very likely to happen, yes. Once a hotfix has been applied, chances are that the object will not have been "unloaded" by the game, so the changes are still applied. You'd have to restart your game in order for this mod to not be applied anymore. No way around that.
 This is supposed to be a way to enable/disable a specific mods without having to delete / re-add them every time.
