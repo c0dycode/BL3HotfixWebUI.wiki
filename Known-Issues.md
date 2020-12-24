@@ -11,3 +11,6 @@ However, this usually can be fixed by either requesting the hotfixes again (go b
 
 # Websocket takes a long time to connect
 This happens for unknown reasons and the only workaround I've found was to use a different browser. Surprisingly Edge worked the best for me.
+
+# I closed B3HM but the icon always stays behind in the systray
+Yeah, I know :/ It's an annoying little bug. I'll try to figure out why that is on the future. For now, just move the cursor over it and it should disappear.
