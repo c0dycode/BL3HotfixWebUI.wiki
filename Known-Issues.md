@@ -16,4 +16,4 @@ This happens for unknown reasons and the only workaround I've found was to use a
 Yeah, I know :/ It's an annoying little bug. I'll try to figure out why that is on the future. For now, just move the cursor over it and it should disappear.
 
 # Websocket just won't connect. No matter how long I wait!
-We've seen this happening with the "Brave" browser. Don't know why that is. The easiest workaround is, use a different browser for the WebUI.
+We've seen this happening with the "Brave" browser. Apparently this can easily be fixed by turning "the shield" off. Apparently this is not possible to do on a per-website basis. Your best bet is to either work around this issue by using the separate browser for the webui (if you decide to make changes frequently) or temporarily disable the shield, setup the mods how you'd like and then activate it again.
