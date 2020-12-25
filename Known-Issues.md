@@ -17,3 +17,6 @@ Yeah, I know :/ It's an annoying little bug. I'll try to figure out why that is 
 
 # Websocket just won't connect. No matter how long I wait!
 We've seen this happening with the "Brave" browser. Apparently this can easily be fixed by turning "the shield" off. Apparently this is not possible to do on a per-website basis. Your best bet is to either work around this issue by using the separate browser for the webui (if you decide to make changes frequently) or temporarily disable the shield, setup the mods how you'd like and then activate it again.
+
+# The log says it could not inject the dll
+So far this seems to be fixed by installing all of the possibly missing "vcredist"s. So make sure you download the AIO package linked [here](https://github.com/c0dycode/BL3HotfixWebUI/wiki/B3HM-Wiki#requirements), extract it, run the **install_all.bat** and THEN restart your PC once it's done installing.
