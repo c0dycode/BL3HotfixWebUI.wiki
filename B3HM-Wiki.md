@@ -7,6 +7,7 @@ This allows you to run mods that work similar to the mods you might be used to f
 # Requirements
 * B3HM
 * Online connection
+* VCRedist (use [this](https://www.techpowerup.com/download/visual-c-redistributable-runtime-package-all-in-one/) AIO-Package and run the **install_all.bat**, after it's done restart your PC)
 
 ## For the DLL it's recommended to use a "loader"
 * [BL3DX11Injection (DLL-Loader)](https://github.com/FromDarkHell/BL3DX11Injection)
