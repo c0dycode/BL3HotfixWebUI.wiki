@@ -34,7 +34,7 @@ The Dll, on the other hand, needs to be either **injected** manually every time 
 
 
 # How to install
-* Download B3HM from [**here**](notavailableyet) and extract it.
+* Download "B3HM.zip" from the newest release [**here**](https://github.com/c0dycode/BL3HotfixWebUI/releases) and extract it.
 
 If you'd like to use the dll-format, check the instructions of the "loader" you use on how to install "plugins" or use any injector to manually inject it into the game.
 
