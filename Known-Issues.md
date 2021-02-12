@@ -20,3 +20,9 @@ We've seen this happening with the "Brave" browser. Apparently this can easily b
 
 # The log says it could not inject the dll
 So far this seems to be fixed by installing all of the possibly missing "vcredist"s. So make sure you download the AIO package linked [here](https://github.com/c0dycode/BL3HotfixWebUI/wiki/B3HM-Wiki#requirements), extract it, run the **install_all.bat** and THEN restart your PC once it's done installing.
+
+# I'm having a hard time getting this to work with the EGS version.
+The EGS-version has some quirks which are difficult for me to debug, since I don't own the game on EGS.
+If you experience ANY issues with this on EGS you can try the following workarounds:
+1.) Use "B3HM.dll" instead of manually launching "B3HM.exe" everytime.
+2.) First launch the game, wait a couple seconds, then launch "B3HM.exe".
